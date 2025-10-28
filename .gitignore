@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.*
+/.vscode
+/dist
+/.expo
+.DS_Store
+coverage/
